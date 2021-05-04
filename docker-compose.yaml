@@ -1,0 +1,14 @@
+version: "3"
+services:
+  portfolio-api-platform:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: portfolio-api-platform:dev-latest
+
+    ports:
+      - 5000:5000
+networks:
+  default:
+    external:
+      name: vik_net
